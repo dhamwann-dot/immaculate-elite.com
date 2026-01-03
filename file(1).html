@@ -1,0 +1,819 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Immaculate Elite Ladies Salon LLC | Deira, Dubai</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Immaculate Elite Ladies Salon LLC – elegant African-inspired hair, beauty, nails, and makeup services for women in Deira, Dubai." />
+  <style>
+    :root {
+      --bg: #faf7f4;
+      --bg-alt: #ffffff;
+      --primary: #b88656;     /* warm gold */
+      --primary-dark: #8b623d;
+      --pink: #c8327a;        /* royal pink accent */
+      --text: #2b2621;
+      --muted: #7b6b5b;
+      --border: #e2d6c8;
+      --accent-light: #f2e5d8;
+      --max-width: 1100px;
+      --radius: 8px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    a {
+      color: var(--primary-dark);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    header {
+      background: rgba(250, 247, 244, 0.9);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0.8rem 1.5rem;
+    }
+
+    .nav-logo {
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      font-size: 0.95rem;
+      text-transform: uppercase;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 1rem;
+      font-size: 0.9rem;
+    }
+
+    .nav-links a {
+      padding: 0.3rem 0.4rem;
+      border-radius: 999px;
+    }
+
+    .nav-links a:hover {
+      background: var(--accent-light);
+      text-decoration: none;
+    }
+
+    .hero {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 2.6rem 1.5rem 3rem;
+      display: grid;
+      grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+      gap: 2rem;
+      align-items: center;
+    }
+
+    .hero-content h1 {
+      font-size: 2.4rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-bottom: 0.7rem;
+    }
+
+    .hero-subtitle {
+      font-size: 1.1rem;
+      color: var(--muted);
+      margin-bottom: 1.4rem;
+    }
+
+    .hero-text {
+      margin-bottom: 1.6rem;
+      max-width: 34rem;
+    }
+
+    .hero-highlights {
+      font-size: 0.95rem;
+      color: var(--muted);
+      margin-bottom: 1.6rem;
+    }
+
+    .hero-highlights span {
+      display: inline-block;
+      margin-right: 0.8rem;
+    }
+
+    .hero-cta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.8rem;
+      align-items: center;
+    }
+
+    .btn-primary,
+    .btn-secondary,
+    .btn-outline-pink {
+      border-radius: 999px;
+      padding: 0.7rem 1.4rem;
+      font-size: 0.9rem;
+      border: none;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-block;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--primary), var(--pink));
+      color: #fff;
+    }
+
+    .btn-primary:hover {
+      background: linear-gradient(135deg, var(--primary-dark), #a52365);
+    }
+
+    .btn-secondary {
+      background: transparent;
+      color: var(--primary-dark);
+      border: 1px solid var(--primary);
+    }
+
+    .btn-secondary:hover {
+      background: var(--accent-light);
+    }
+
+    .btn-outline-pink {
+      background: transparent;
+      color: var(--pink);
+      border: 1px solid var(--pink);
+    }
+
+    .btn-outline-pink:hover {
+      background: rgba(200, 50, 122, 0.06);
+    }
+
+    .hero-card {
+      background: var(--bg-alt);
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      padding: 1.5rem;
+      box-shadow: 0 14px 30px rgba(0, 0, 0, 0.04);
+    }
+
+    .hero-card h3 {
+      font-size: 1rem;
+      margin-bottom: 0.3rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    .hero-card p {
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin-bottom: 0.4rem;
+    }
+
+    .hero-card hr {
+      border: none;
+      border-top: 1px solid var(--border);
+      margin: 0.7rem 0;
+    }
+
+    main {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 0 1.5rem 3rem;
+    }
+
+    section {
+      margin-bottom: 3rem;
+    }
+
+    section h2 {
+      font-size: 1.4rem;
+      margin-bottom: 0.4rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    section .section-subtitle {
+      font-size: 0.95rem;
+      color: var(--muted);
+      margin-bottom: 1.3rem;
+      max-width: 32rem;
+    }
+
+    .two-column {
+      display: grid;
+      grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+      gap: 2rem;
+      align-items: flex-start;
+    }
+
+    .card {
+      background: var(--bg-alt);
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      padding: 1.3rem 1.4rem;
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 1.4rem;
+    }
+
+    .service-title {
+      font-weight: 600;
+      margin-bottom: 0.2rem;
+    }
+
+    .service-body {
+      font-size: 0.95rem;
+      color: var(--muted);
+    }
+
+    .pricing-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.95rem;
+      background: var(--bg-alt);
+      border-radius: var(--radius);
+      overflow: hidden;
+      border: 1px solid var(--border);
+    }
+
+    .pricing-table th,
+    .pricing-table td {
+      padding: 0.7rem 0.8rem;
+      border-bottom: 1px solid var(--border);
+      text-align: left;
+    }
+
+    .pricing-table th {
+      background: var(--accent-light);
+      font-weight: 600;
+      font-size: 0.9rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    .pricing-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1rem;
+    }
+
+    .gallery-item {
+      background: var(--bg-alt);
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      height: 160px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.9rem;
+      color: var(--muted);
+      text-align: center;
+      padding: 0.8rem;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+      gap: 2rem;
+      align-items: flex-start;
+    }
+
+    .contact-details p {
+      margin-bottom: 0.4rem;
+    }
+
+    .hours-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 0.4rem 1.2rem;
+      font-size: 0.9rem;
+    }
+
+    /* Booking form */
+
+    .booking-form {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1rem 1.4rem;
+      margin-top: 0.8rem;
+    }
+
+    .booking-field {
+      display: flex;
+      flex-direction: column;
+      gap: 0.3rem;
+      font-size: 0.9rem;
+    }
+
+    .booking-field label {
+      color: var(--muted);
+    }
+
+    .booking-field input,
+    .booking-field select,
+    .booking-field textarea {
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      padding: 0.5rem 0.6rem;
+      font-size: 0.9rem;
+      font-family: inherit;
+      background: var(--bg-alt);
+    }
+
+    .booking-field textarea {
+      min-height: 80px;
+      resize: vertical;
+    }
+
+    .booking-actions {
+      margin-top: 1rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.8rem;
+      align-items: center;
+    }
+
+    .booking-note {
+      margin-top: 0.6rem;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 1.4rem 1.5rem 1.8rem;
+      font-size: 0.85rem;
+      color: var(--muted);
+      background: #f4ece4;
+      margin-top: 1rem;
+    }
+
+    .footer-inner {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.8rem;
+      align-items: center;
+    }
+
+    @media (max-width: 900px) {
+      .hero,
+      .two-column,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        padding-top: 2rem;
+      }
+
+      .hero-card {
+        order: -1;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .nav {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.4rem;
+      }
+
+      .nav-links {
+        flex-wrap: wrap;
+      }
+
+      .hero {
+        padding: 1.6rem 1.2rem 2.4rem;
+      }
+
+      .hero-content h1 {
+        font-size: 1.9rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav">
+      <div class="nav-logo">Immaculate Elite Ladies Salon LLC</div>
+      <nav class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#booking">Book Online</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h1>Immaculate Elite Ladies Salon</h1>
+      <p class="hero-subtitle">Refined African-inspired beauty, crafted in the heart of Deira, Dubai.</p>
+      <p class="hero-text">
+        Immaculate Elite Ladies Salon LLC is a ladies‑only sanctuary where everyday maintenance meets understated luxury.
+        From long‑lasting protective styles and healthy natural hair care to polished nails and flawless soft‑glam makeup,
+        every service is delivered with precision, discretion, and genuine care.
+      </p>
+      <p class="hero-highlights">
+        <span>• Signature braids, weaves & natural hair</span>
+        <span>• Manicure, pedicure, gel & acrylics</span>
+        <span>• Facials, waxing, threading & brows</span>
+        <span>• Elegant makeup, lashes & mobile services</span>
+      </p>
+      <div class="hero-cta">
+        <a class="btn-primary" href="#booking">
+          Book Your Slot Online
+        </a>
+        <a class="btn-secondary" href="tel:+971556633742">
+          Call the Salon Now
+        </a>
+      </div>
+    </div>
+    <div class="hero-card">
+      <h3>Visit Us in Deira</h3>
+      <p><strong>Immaculate Elite Ladies Salon LLC</strong></p>
+      <p>Municipality Darwish Mall – 11, Shop 505<br />
+         Al Maktoum Rd, Al Rigga – Deira<br />
+         Dubai, United Arab Emirates</p>
+      <hr />
+      <p><strong>Phone / WhatsApp:</strong> +971 55 663 3742</p>
+      <p><strong>Email:</strong> info@immaculate-elite.com</p>
+      <p>
+        <strong>Instagram:</strong>
+        <a href="https://www.instagram.com/immaculateeliteladies?igsh=MTBicmV3dW04dDljZg==" target="_blank" rel="noopener">
+          @immaculateeliteladies
+        </a>
+      </p>
+      <p>
+        <strong>TikTok:</strong>
+        <a href="https://www.tiktok.com/@immaculate.elite5?_r=1&_t=ZS-92k88AhfjLW" target="_blank" rel="noopener">
+          @immaculate.elite5
+        </a>
+      </p>
+    </div>
+  </section>
+
+  <main>
+    <section id="about">
+      <h2>About Immaculate Elite Ladies Salon LLC</h2>
+      <p class="section-subtitle">
+        A discreet, ladies‑only beauty space in Deira, Dubai, where African‑inspired expertise meets a calm,
+        polished and welcoming atmosphere.
+      </p>
+      <div class="two-column">
+        <div>
+          <p>
+            Immaculate Elite Ladies Salon LLC is a women‑only beauty destination in Deira, Dubai,
+            dedicated to elegant, long‑lasting results. We specialize in African and multicultural hair,
+            complemented by a full menu of beauty, nail, and makeup services tailored for both everyday life and special occasions.
+          </p>
+          <p>
+            Our philosophy is simple: every guest should leave feeling refined, confident, and beautifully put‑together —
+            without feeling rushed or overlooked. From your first consultation to your final mirror check,
+            our team focuses on healthy hair practices, clean technique, and finishes that photograph beautifully.
+          </p>
+          <p>
+            Many of our clients treat Immaculate Elite as their regular beauty home, trusting us with signature looks,
+            protective styles, and milestone moments. Whether you need a quick braid refresh, a seamless weave install,
+            a classic manicure, or soft glam for an event, our stylists take the time to understand your preferences
+            and deliver a look that feels authentically you.
+          </p>
+        </div>
+        <div class="card">
+          <p><strong>Ladies‑Only Environment</strong><br />
+            A respectful, comfortable space designed exclusively for women.</p>
+          <p><strong>Textured Hair Expertise</strong><br />
+            Dedicated experience with Afro, textured, and protective styles.</p>
+          <p><strong>Convenient Deira Location</strong><br />
+            Municipality Darwish Mall, easily accessible and central.</p>
+          <p><strong>Extended Hours</strong><br />
+            Late evenings on weekends to accommodate busy schedules.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="services">
+      <h2>Services</h2>
+      <p class="section-subtitle">
+        A curated menu of hair, nails, beauty, and makeup services designed to keep you looking elegant,
+        protected, and well‑maintained.
+      </p>
+      <div class="services-grid">
+        <div class="card">
+          <div class="service-title">Hair</div>
+          <p class="service-body">
+            Braids, cornrows, weaves, sew‑ins, extensions, hair relaxing, coloring, trimming, and wig styling.
+            From everyday protective styles to full glam, we focus on neat finishes, gentle handling,
+            and styles that last.
+          </p>
+        </div>
+        <div class="card">
+          <div class="service-title">Hair Treatments</div>
+          <p class="service-body">
+            Deep conditioning, protein therapy, scalp treatments, and hair spa services to restore strength,
+            moisture, and shine. Ideal for relaxed, colored, or protective‑style prep and maintenance.
+          </p>
+        </div>
+        <div class="card">
+          <div class="service-title">Nails &amp; Hands/Feet</div>
+          <p class="service-body">
+            Manicure, pedicure, gel polish, and acrylic enhancements. Choose from simple, elegant finishes
+            or bolder looks, with strong focus on hygiene and comfort in every visit.
+          </p>
+        </div>
+        <div class="card">
+          <div class="service-title">Beauty &amp; Skin</div>
+          <p class="service-body">
+            Facials, waxing, threading, and eyebrow shaping to keep your skin smooth, clean, and photo‑ready.
+            We aim for effective results while keeping your comfort and skin sensitivity in mind.
+          </p>
+        </div>
+        <div class="card">
+          <div class="service-title">Makeup &amp; Lashes</div>
+          <p class="service-body">
+            Everyday makeup, party and event glam, plus lash application.
+            From soft, natural looks to statement evening styles, each session is tailored to your features,
+            outfit, and occasion.
+          </p>
+        </div>
+        <div class="card">
+          <div class="service-title">Add‑Ons &amp; Retail</div>
+          <p class="service-body">
+            Hair care products, hair accessories, mink lashes, and hair oil treatments that help you maintain
+            your style and hair health between salon visits.
+          </p>
+        </div>
+        <div class="card">
+          <div class="service-title">Mobile / On‑Call Services</div>
+          <p class="service-body">
+            Selected braiding and styling services available in‑home for nearby areas at a premium surcharge.
+            Ideal for busy professionals, moms, or special events at home.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing">
+      <h2>Pricing Guide</h2>
+      <p class="section-subtitle">
+        Prices are indicative ranges and may vary based on hair length, volume, style complexity, and product usage.
+        Final quotes are confirmed in‑salon after consultation. Hair length, volume, and style complexity may increase
+        the final price; your stylist will confirm before starting.
+      </p>
+      <table class="pricing-table">
+        <thead>
+          <tr>
+            <th>Service</th>
+            <th>Approx. Price (AED)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Braids / cornrows</td>
+            <td>120 – 350</td>
+          </tr>
+          <tr>
+            <td>Weave / sew‑in &amp; install</td>
+            <td>180 – 250</td>
+          </tr>
+          <tr>
+            <td>Hair relax / treatment</td>
+            <td>120 – 200</td>
+          </tr>
+          <tr>
+            <td>Colouring / highlights</td>
+            <td>100 – 200</td>
+          </tr>
+          <tr>
+            <td>Manicure / pedicure</td>
+            <td>50 – 150</td>
+          </tr>
+          <tr>
+            <td>Facial / waxing / threading</td>
+            <td>50 – 150</td>
+          </tr>
+          <tr>
+            <td>Eyelash installation</td>
+            <td>100 – 150</td>
+          </tr>
+          <tr>
+            <td>Makeup (event)</td>
+            <td>200 – 500</td>
+          </tr>
+          <tr>
+            <td>Locs installation</td>
+            <td>200 – 300</td>
+          </tr>
+          <tr>
+            <td>Locs retouch</td>
+            <td>80 – 120</td>
+          </tr>
+          <tr>
+            <td>Mobile service surcharge</td>
+            <td>+20% to +50% depending on travel</td>
+          </tr>
+        </tbody>
+      </table>
+      <p style="margin-top:0.8rem; font-size:0.9rem; color:var(--muted);">
+        For a precise quote, please send us a WhatsApp message with your desired style and a reference photo,
+        or visit us in person for a quick consultation.
+      </p>
+    </section>
+
+    <section id="gallery">
+      <h2>Gallery</h2>
+      <p class="section-subtitle">
+        A glimpse of our work — from neat braids and glossy weaves to polished nails and soft glam makeup.
+        Replace these placeholders with your actual salon photos.
+      </p>
+      <div class="gallery-grid">
+        <div class="gallery-item">Gallery Image Placeholder 1<br />(braids / cornrows)</div>
+        <div class="gallery-item">Gallery Image Placeholder 2<br />(weave / sew‑in)</div>
+        <div class="gallery-item">Gallery Image Placeholder 3<br />(nails)</div>
+        <div class="gallery-item">Gallery Image Placeholder 4<br />(makeup &amp; lashes)</div>
+        <div class="gallery-item">Gallery Image Placeholder 5<br />(before / after)</div>
+        <div class="gallery-item">Gallery Image Placeholder 6<br />(salon interior)</div>
+      </div>
+    </section>
+
+    <section id="booking">
+      <h2>Book Online</h2>
+      <p class="section-subtitle">
+        Share your details and preferred slot below. Our team will review your request and confirm your booking
+        via WhatsApp or email.
+      </p>
+      <!-- Simple mailto-based form. On submit, it opens the visitor's email client with the details. -->
+      <form
+        class="card"
+        action="mailto:info@immaculate-elite.com"
+        method="post"
+        enctype="text/plain"
+      >
+        <div class="booking-form">
+          <div class="booking-field">
+            <label for="name">Full Name*</label>
+            <input type="text" id="name" name="Full Name" required placeholder="Your full name" />
+          </div>
+          <div class="booking-field">
+            <label for="phone">Phone / WhatsApp*</label>
+            <input type="tel" id="phone" name="Phone / WhatsApp" required placeholder="+971 5X XXX XXXX" />
+          </div>
+          <div class="booking-field">
+            <label for="email">Email (optional)</label>
+            <input type="email" id="email" name="Email" placeholder="you@example.com" />
+          </div>
+          <div class="booking-field">
+            <label for="service">Preferred Service*</label>
+            <select id="service" name="Preferred Service" required>
+              <option value="">Select a service</option>
+              <option>Braids / cornrows</option>
+              <option>Weave / sew-in &amp; install</option>
+              <option>Hair relax / treatment</option>
+              <option>Colouring / highlights</option>
+              <option>Manicure / pedicure</option>
+              <option>Facial / waxing / threading</option>
+              <option>Eyelash installation</option>
+              <option>Makeup (event)</option>
+              <option>Locs installation</option>
+              <option>Locs retouch</option>
+              <option>Mobile service (on-call)</option>
+              <option>Other / combination</option>
+            </select>
+          </div>
+          <div class="booking-field">
+            <label for="date">Preferred Date*</label>
+            <input type="date" id="date" name="Preferred Date" required />
+          </div>
+          <div class="booking-field">
+            <label for="time">Preferred Time*</label>
+            <input type="time" id="time" name="Preferred Time" required />
+          </div>
+          <div class="booking-field" style="grid-column: 1 / -1;">
+            <label for="notes">Notes (style, length, reference link, etc.)</label>
+            <textarea
+              id="notes"
+              name="Notes"
+              placeholder="Tell us your desired style, hair length, and any other details. You can paste a link to a reference photo."
+            ></textarea>
+          </div>
+        </div>
+        <div class="booking-actions">
+          <button type="submit" class="btn-primary">Submit Booking Request</button>
+          <a href="https://wa.me/971556633742" target="_blank" rel="noopener" class="btn-outline-pink">
+            Or Book Your Slot on WhatsApp
+          </a>
+        </div>
+        <p class="booking-note">
+          This form creates an email request. Your appointment is confirmed only after you receive a confirmation message
+          from Immaculate Elite Ladies Salon LLC.
+        </p>
+      </form>
+    </section>
+
+    <section id="contact">
+      <h2>Contact &amp; Booking</h2>
+      <p class="section-subtitle">
+        Book your appointment or send us a message for style consultations and availability.
+      </p>
+      <div class="contact-grid">
+        <div class="contact-details">
+          <p><strong>Address</strong></p>
+          <p>
+            Immaculate Elite Ladies Salon LLC<br />
+            Municipality Darwish Mall – 11, Shop 505<br />
+            Al Maktoum Rd, Al Rigga – Deira<br />
+            Dubai, United Arab Emirates
+          </p>
+          <p><strong>Phone / WhatsApp:</strong> <a href="tel:+971556633742">+971 55 663 3742</a></p>
+          <p><strong>Email:</strong> <a href="mailto:info@immaculate-elite.com">info@immaculate-elite.com</a></p>
+          <p>
+            <strong>Instagram:</strong>
+            <a href="https://www.instagram.com/immaculateeliteladies?igsh=MTBicmV3dW04dDljZg==" target="_blank" rel="noopener">
+              @immaculateeliteladies
+            </a>
+          </p>
+          <p>
+            <strong>TikTok:</strong>
+            <a href="https://www.tiktok.com/@immaculate.elite5?_r=1&_t=ZS-92k88AhfjLW" target="_blank" rel="noopener">
+              @immaculate.elite5
+            </a>
+          </p>
+          <p style="margin-top:0.8rem;">
+            For faster responses, please send us a WhatsApp message with your preferred date, time,
+            and a reference photo of your desired look.
+          </p>
+          <div style="margin-top:1rem;">
+            <a class="btn-primary" href="https://wa.me/971556633742" target="_blank" rel="noopener">
+              Book Your Slot on WhatsApp
+            </a>
+          </div>
+        </div>
+        <div class="card">
+          <p><strong>Opening Hours</strong></p>
+          <div class="hours-grid" style="margin-top:0.5rem;">
+            <div>Friday</div><div>10:00 AM – 9:00 PM</div>
+            <div>Saturday</div><div>10:00 AM – 11:00 PM</div>
+            <div>Sunday</div><div>2:00 PM – 9:00 PM</div>
+            <div>Monday</div><div>10:00 AM – 9:00 PM</div>
+            <div>Tuesday</div><div>10:00 AM – 9:00 PM</div>
+            <div>Wednesday</div><div>10:00 AM – 9:00 PM</div>
+            <div>Thursday</div><div>10:00 AM – 9:00 PM</div>
+          </div>
+          <p style="margin-top:0.8rem; font-size:0.9rem; color:var(--muted);">
+            Walk‑ins are welcome when available. To secure your preferred time,
+            we recommend booking in advance.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div>© Immaculate Elite Ladies Salon LLC, Deira, Dubai, United Arab Emirates. All rights reserved.</div>
+      <div>
+        <a href="#">Privacy Policy</a> · <a href="#">Terms &amp; Conditions</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
